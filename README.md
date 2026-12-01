@@ -177,6 +177,15 @@ cooler than the rest of the rice.
 
 ## COSMIC Desktop
 
+**Theme pack (COSMIC 1.12 or later):** download
+[Tokyo-Night.zip](https://github.com/atraxsrc/cosmic-tokyonight-theme/releases/latest/download/Tokyo-Night.zip),
+then Settings → Desktop → Appearance → **Import** and pick it. One file
+sets the theme, wallpaper and fonts, and adds Tokyo Night to the Dark themes there.
+Icons still come from `./icons/install.sh` (see Icons below), and the
+terminals, apps and cursor from their own sections.
+
+Without the pack:
+
 Settings → Desktop → Appearance → **Dark** → **Import** → `cosmic/TokyoNight.ron`
 
 Or from a terminal in this folder, which takes the whole file:
