@@ -4,10 +4,10 @@
 
 ![Tokyo Night palette](assets/palette.png)
 
-Pop!_OS 24.04 on COSMIC in Tokyo Night navy, blue and lime: desktop, terminal,
+Pop!_OS 26.04 on COSMIC in Tokyo Night navy, blue and lime: desktop, terminal,
 shell, editor, Firefox, Brave, cursor, wallpapers.
 
-![Pop!_OS](https://img.shields.io/badge/Pop!_OS-24.04_LTS-48B9C7?style=for-the-badge&logo=popos&logoColor=white)
+![Pop!_OS](https://img.shields.io/badge/Pop!_OS-26.04_LTS-48B9C7?style=for-the-badge&logo=popos&logoColor=white)
 ![COSMIC](https://img.shields.io/badge/COSMIC-1.0.0-ff6b35?style=for-the-badge)
 ![Tokyo Night](https://img.shields.io/badge/Theme-Tokyo_Night_Dark-7aa2f7?style=for-the-badge)
 ![Firefox](https://img.shields.io/badge/Firefox-Cosmic_Night-a8ec61?style=for-the-badge&logo=firefox-browser&logoColor=white)
@@ -871,7 +871,7 @@ puts the Pop cursor back.
 
 | Tool | What it does |
 |------|-------------|
-| [Pop!_OS 24.04](https://pop.system76.com/) | Base OS by System76 |
+| [Pop!_OS 26.04](https://pop.system76.com/) | Base OS by System76 |
 | [COSMIC DE](https://system76.com/cosmic) | Desktop environment |
 | [oh-my-zsh](https://ohmyz.sh/) | zsh framework + plugins |
 | [lsd](https://github.com/lsd-rs/lsd) | `ls` with icons and colours |
